@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madison Sullivan</title>
+  <meta name="claude:search" content="Personal academic website for a mathematics PhD student, with a dark banner of gold flow streamlines, a sticky menu bar, and pages for research, publications, teaching and CV. Academic homepage or portfolio site.">
+  <meta name="description" content="Madison Sullivan, Ph.D. student in Mathematics at Purdue University. Scientific machine learning, neural operators and uncertainty quantification.">
+  <!-- Link previews (LinkedIn, Slack, etc.). Replace YOUR-USERNAME after you create your GitHub repo. -->
+  <meta property="og:title" content="Madison Sullivan, Mathematics Ph.D. Student at Purdue">
+  <meta property="og:description" content="Scientific machine learning, neural operators and uncertainty quantification.">
+  <meta property="og:url" content="https://YOUR-USERNAME.github.io/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Banner (same on every page) ===== -->
+  <header class="banner">
+    <div class="container">
+      <div class="banner-tag">SciML &middot; UQ &middot; Neural Operators @ Purdue Math</div>
+      <a class="banner-name" href="index.html">Madison Sullivan</a>
+      <p class="banner-sub">Ph.D. Student in Mathematics &middot; Purdue University</p>
+    </div>
+  </header>
+
+  <!-- ===== Menu bar (same on every page; add a page by adding a link here on each page) ===== -->
+  <nav class="site-nav" aria-label="Main">
+    <div class="container">
+      <a href="index.html" class="active" aria-current="page">Home</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="cv.html">CV</a>
+    </div>
+  </nav>
+
+  <main id="main" class="container">
+
+    <!-- Optional announcement: delete this comment's first and last lines to show it (e.g. when you're on the job market).
+    <div class="notice"><strong>Seeking summer 2027 research internships</strong> &middot; open to national lab and industry R&amp;D roles</div>
+    -->
+
+    <section class="profile" aria-label="Profile">
+      <!-- Photo: put your picture in the images folder and change the file name below (e.g. images/profile.jpg) -->
+      <img src="images/profile.svg" alt="Madison Sullivan" width="300" height="380">
+      <div>
+        <ul class="profile-list">
+          <li><strong>Position</strong> Ph.D. Student in Mathematics (expected May 2029)</li>
+          <li><strong>Advisor</strong> <a href="https://www.math.purdue.edu/~lin491/">Dr. Guang Lin</a></li>
+          <li><strong>Interests</strong> Scientific machine learning, neural operators, uncertainty quantification, data-efficient medical modeling</li>
+          <li><strong>Education</strong> M.S. (2023) and B.S. (2022) in Mathematics, Wright State University</li>
+          <li><strong>Email</strong> <a href="mailto:sulli434@purdue.edu">sulli434@purdue.edu</a></li>
+          <li><strong>Location</strong> West Lafayette, IN</li>
+          <!-- Profile links: paste your URLs, then delete this line and the closing line below to show them.
+          <li><strong>GitHub</strong> <a href="https://github.com/YOUR-USERNAME">github.com/YOUR-USERNAME</a></li>
+          <li><strong>LinkedIn</strong> <a href="https://www.linkedin.com/in/YOUR-PROFILE">linkedin.com/in/YOUR-PROFILE</a></li>
+          <li><strong>Scholar</strong> <a href="https://scholar.google.com/citations?user=YOUR-ID">Google Scholar</a></li>
+          -->
+        </ul>
+        <a class="btn" href="files/Madison_Sullivan_CV.pdf">Download CV (PDF)</a>
+        <a class="btn alt" href="research.html">See my research</a>
+      </div>
+    </section>
+
+    <h2>About me</h2>
+    <p>I am a Ph.D. student in the Department of Mathematics at Purdue University, working in <a href="https://www.math.purdue.edu/~lin491/">Dr. Guang Lin&rsquo;s lab</a>. My research sits at the intersection of <strong>scientific machine learning</strong> and <strong>uncertainty quantification</strong>: building models that learn from scientific and clinical data, especially when that data is sparse, noisy or expensive to collect.</p>
+    <p>My current work develops <strong>multi-modal mortality prediction models for Duchenne Muscular Dystrophy</strong>, fusing clinical biomarkers with cardiac MRI metrics and image-derived features, along with methods for modeling disease progression under extreme data scarcity. In summer 2026 I was a research assistant at <strong>Oak Ridge National Laboratory</strong>, integrating score-based filtering into neural operator models for long-horizon forecasting of fluid dynamics.</p>
+    <p>Before Purdue, I earned my B.S. and M.S. in Mathematics at Wright State University, with research experience at the Air Force Institute of Technology and a Dartmouth College REU.</p>
+
+    <h2>Research interests</h2>
+    <div class="cards">
+      <div class="card"><h3>Neural operators &amp; SciML</h3><p>Learning solution operators of physical systems and keeping their forecasts accurate over long horizons.</p></div>
+      <div class="card"><h3>Uncertainty quantification</h3><p>Calibrated uncertainty for predictions and patient trajectories, including Bayesian and score-based methods.</p></div>
+      <div class="card"><h3>Learning from scarce data</h3><p>Transfer learning, synthetic data augmentation and multi-modal fusion when only a few samples exist.</p></div>
+    </div>
+
+    <h2>News</h2>
+    <ul class="news">
+      <li><span class="date">Aug 2026</span><span>Wrapped up a summer as a research assistant at <strong>Oak Ridge National Laboratory</strong> with Dr. Guannan Zhang.</span></li>
+      <li><span class="date">Jun 2026</span><span>Started summer research at ORNL on score-based filtering for neural operator forecasting.</span></li>
+      <li><span class="date">Apr 2026</span><span>Received a <strong>Certificate of Merit</strong> from the Purdue Mathematics Department.</span></li>
+      <li><span class="date">Jun 2025</span><span>Joined Dr. Guang Lin&rsquo;s lab to work on data-efficient risk models for Duchenne Muscular Dystrophy.</span></li>
+      <li><span class="date">Jan 2025</span><span>Joined the Integrated Imaging Lab, contributing cone-beam CT geometry to MBIRJAX.</span></li>
+      <li><span class="date">Aug 2023</span><span>Started my Ph.D. in Mathematics at Purdue University.</span></li>
+    </ul>
+
+    <h2>Skills</h2>
+    <div class="skill-row"><strong>Methods</strong><div class="tags"><span class="tag">Scientific machine learning</span><span class="tag">Neural operators</span><span class="tag">Uncertainty quantification</span><span class="tag">Large language models</span><span class="tag">Parameter auto-tuning</span></div></div>
+    <div class="skill-row"><strong>Languages</strong><div class="tags"><span class="tag">Python</span><span class="tag">MATLAB</span><span class="tag">R</span><span class="tag">Bash</span><span class="tag">LaTeX</span></div></div>
+    <div class="skill-row"><strong>Libraries &amp; tools</strong><div class="tags"><span class="tag">PyTorch</span><span class="tag">JAX</span><span class="tag">scikit-learn</span><span class="tag">SciPy</span><span class="tag">NumPy</span><span class="tag">pandas</span><span class="tag">Matplotlib</span><span class="tag">Git</span><span class="tag">Conda</span></div></div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>&copy; 2026 Madison Sullivan &middot; Department of Mathematics, Purdue University</span>
+      <span><a href="mailto:sulli434@purdue.edu">sulli434@purdue.edu</a> &middot; Last updated December 2026</span>
+    </div>
+  </footer>
+</body>
+</html>

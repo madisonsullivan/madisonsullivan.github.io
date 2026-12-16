@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research | Madison Sullivan</title>
+  <meta name="claude:search" content="Personal academic website for a mathematics PhD student, with a dark banner of gold flow streamlines, a sticky menu bar, and pages for research, publications, teaching and CV. Academic homepage or portfolio site.">
+  <meta name="description" content="Madison Sullivan, Ph.D. student in Mathematics at Purdue University. Scientific machine learning, neural operators and uncertainty quantification.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Banner (same on every page) ===== -->
+  <header class="banner">
+    <div class="container">
+      <div class="banner-tag">SciML &middot; UQ &middot; Neural Operators @ Purdue Math</div>
+      <a class="banner-name" href="index.html">Madison Sullivan</a>
+      <p class="banner-sub">Ph.D. Student in Mathematics &middot; Purdue University</p>
+    </div>
+  </header>
+
+  <!-- ===== Menu bar (same on every page; add a page by adding a link here on each page) ===== -->
+  <nav class="site-nav" aria-label="Main">
+    <div class="container">
+      <a href="index.html">Home</a>
+      <a href="research.html" class="active" aria-current="page">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="cv.html">CV</a>
+    </div>
+  </nav>
+
+  <main id="main" class="container">
+
+    <h1>Research</h1>
+    <p>I develop machine learning methods for scientific and medical problems where data is limited and uncertainty matters. Below are my current and past projects.</p>
+
+    <h2>Current</h2>
+    <div class="entry">
+      <div><h3>Data-efficient mortality risk models for Duchenne Muscular Dystrophy</h3>
+      <p class="meta">Guang Lin&rsquo;s Lab, Purdue University &middot; Advisor: Dr. Guang Lin</p></div>
+      <span class="when">Jun 2025 &ndash; present</span>
+      <ul>
+        <li>Building multi-modal mortality prediction models that fuse clinical biomarkers, cardiac MRI (CMR) metrics and image-derived features into a single risk model.</li>
+        <li>Designing algorithms for longitudinal disease progression modeling under extreme data scarcity: transfer-learning pipelines, synthetic data augmentation and uncertainty quantification of patient trajectories.</li>
+      </ul>
+      <div class="tags" style="grid-column:1/-1"><span class="tag">Multi-modal learning</span><span class="tag">Transfer learning</span><span class="tag">UQ</span><span class="tag">Medical imaging</span></div>
+    </div>
+
+    <h2>Past projects</h2>
+    <div class="entry">
+      <div><h3>Score-based filtering for neural operator forecasting</h3>
+      <p class="meta">Oak Ridge National Laboratory &middot; Advisor: Dr. Guannan Zhang</p></div>
+      <span class="when">Jun &ndash; Aug 2026</span>
+      <ul><li>Integrated score-based filtering into neural operator forecasting models, using sparse, noisy observations to improve long-horizon prediction accuracy in fluid dynamics simulations.</li></ul>
+      <div class="tags" style="grid-column:1/-1"><span class="tag">Neural operators</span><span class="tag">Data assimilation</span><span class="tag">Fluid dynamics</span></div>
+    </div>
+    <div class="entry">
+      <div><h3>Cone-beam CT geometry in MBIRJAX</h3>
+      <p class="meta">Integrated Imaging Lab, Purdue &middot; Advisors: Dr. Gregory Buzzard and Dr. Charles Bouman</p></div>
+      <span class="when">Jan &ndash; May 2025</span>
+      <ul><li>Contributed to implementing a custom cone-beam CT geometry in MBIRJAX that uses object translation instead of rotation.</li></ul>
+      <div class="tags" style="grid-column:1/-1"><span class="tag">Computational imaging</span><span class="tag">JAX</span><span class="tag">Open-source software</span></div>
+    </div>
+    <div class="entry">
+      <div><h3>Machine-learned interatomic potentials for Ni&ndash;Sb</h3>
+      <p class="meta">Air Force Institute of Technology &middot; Advisor: Dr. Adib Samin</p></div>
+      <span class="when">Jun &ndash; Oct 2021</span>
+      <ul>
+        <li>Built a machine-learning interatomic potential to model Ni&ndash;Sb interactions in molten-salt reactor environments.</li>
+        <li>Generated a high-fidelity DFT reference database and trained a model that predicts potential energies for arbitrary cell geometries.</li>
+      </ul>
+      <div class="tags" style="grid-column:1/-1"><span class="tag">Materials modeling</span><span class="tag">DFT</span><span class="tag">Machine learning</span></div>
+    </div>
+    <div class="entry">
+      <div><h3>Watershed chloride monitoring</h3>
+      <p class="meta">Wright State University</p></div>
+      <span class="when">Aug &ndash; Dec 2020</span>
+      <ul><li>Sampled chloride levels in local watersheds and analyzed pollutant fate and transport with statistical and physical modeling; presented results at a departmental research symposium.</li></ul>
+    </div>
+    <div class="entry">
+      <div><h3>Bayesian machine learning for ice-sheet and sea-ice dynamics</h3>
+      <p class="meta">REU, Dartmouth College</p></div>
+      <span class="when">Jun &ndash; Aug 2020</span>
+      <ul>
+        <li>Applied Bayesian machine learning in Python to model ice-sheet dynamics and interpret mechanical properties from sparse, noisy measurements.</li>
+        <li>Developed a multi-scale statistical inference framework combining small-scale sensors with satellite data to estimate sea-ice displacement.</li>
+      </ul>
+      <div class="tags" style="grid-column:1/-1"><span class="tag">Bayesian inference</span><span class="tag">Geoscience</span></div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>&copy; 2026 Madison Sullivan &middot; Department of Mathematics, Purdue University</span>
+      <span><a href="mailto:sulli434@purdue.edu">sulli434@purdue.edu</a> &middot; Last updated December 2026</span>
+    </div>
+  </footer>
+</body>
+</html>

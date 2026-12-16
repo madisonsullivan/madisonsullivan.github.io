@@ -1,0 +1,102 @@
+/* =========================================================
+   Madison Sullivan — personal site
+   Change the colors here to restyle the whole site.
+   ========================================================= */
+:root {
+  color-scheme: light dark;
+  --gold: #CFB991;          /* Purdue "Boilermaker Gold" */
+  --gold-deep: light-dark(#8E6F3E, #DDB945);  /* headings, links, accents */
+  --ink: light-dark(#1d1d1b, #ece8df);
+  --muted: light-dark(#5d5a54, #a9a49a);
+  --bg: light-dark(#ffffff, #121212);
+  --panel: light-dark(#f7f4ee, #1c1b19);
+  --line: light-dark(#e4ddd0, #34312b);
+  --bar: #141414;           /* banner + menu bar */
+  --width: 1040px;
+}
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark]  { color-scheme: dark; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 72px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.65 "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  overflow-x: clip;
+}
+h1, h2, h3 { font-family: "Source Serif 4", Georgia, "Times New Roman", serif; line-height: 1.15; color: var(--ink); }
+h2 { font-size: 1.65rem; margin: 2.8rem 0 1rem; padding-bottom: .4rem; border-bottom: 2px solid var(--gold); }
+h3 { font-size: 1.2rem; margin: 0 0 .35rem; }
+a { color: var(--gold-deep); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+.container { width: min(92%, var(--width)); margin: 0 auto; }
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 10; background: #fff; color: #000; padding: .5rem 1rem; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+/* ---------- Banner header ----------
+   To use a photo instead, replace banner.svg with e.g. banner.jpg */
+.banner {
+  background: var(--bar) url("images/banner.svg") center / cover no-repeat;
+  color: #fff;
+}
+.banner .container { position: relative; min-height: 230px; display: flex; flex-direction: column; justify-content: flex-end; padding: 2.2rem 0 1.8rem; }
+.banner-name { font-family: "Source Serif 4", Georgia, serif; font-size: clamp(2.1rem, 5vw, 3.2rem); font-weight: 600; color: #fff; text-decoration: none; line-height: 1.05; }
+.banner-sub { margin: .5rem 0 0; color: #e8e2d4; font-size: 1.05rem; }
+.banner-tag { position: absolute; top: 1.2rem; right: 0; color: var(--gold); font-weight: 600; letter-spacing: .02em; font-size: .95rem; }
+@media (max-width: 640px) { .banner-tag { position: static; order: -1; margin-bottom: 2.5rem; } }
+
+/* ---------- Menu bar ---------- */
+.site-nav { background: var(--bar); border-top: 1px solid #2c2a26; position: sticky; top: 0; z-index: 5; }
+.site-nav .container { display: flex; gap: .2rem; overflow-x: auto; }
+.site-nav a { color: #e8e2d4; text-decoration: none; padding: .85rem .95rem; border-bottom: 3px solid transparent; white-space: nowrap; font-weight: 600; font-size: .98rem; }
+.site-nav a:hover { color: #fff; border-bottom-color: #6b5a35; }
+.site-nav a.active { color: var(--gold); border-bottom-color: var(--gold); }
+
+main { padding: 2.4rem 0 3rem; }
+
+/* ---------- Optional announcement banner ---------- */
+.notice { background: var(--panel); border-left: 4px solid var(--gold); padding: .8rem 1.1rem; margin-bottom: 2rem; }
+
+/* ---------- Profile (photo left, details right) ---------- */
+.profile { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 2.4rem; align-items: start; }
+.profile img { width: 100%; aspect-ratio: 300 / 380; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); }
+.profile-list { list-style: none; padding: 0; margin: 0 0 1.3rem; }
+.profile-list li { display: grid; grid-template-columns: 7em minmax(0, 1fr); gap: .8rem; padding: .32rem 0; border-bottom: 1px solid var(--line); }
+@media (max-width: 720px) { .profile { grid-template-columns: 1fr; } .profile img { max-width: 200px; } }
+
+.btn { display: inline-block; background: var(--bar); color: var(--gold); padding: .6rem 1.2rem; border-radius: 4px; text-decoration: none; font-weight: 600; border: 1px solid var(--gold); margin: 0 .5rem .5rem 0; }
+.btn:hover { background: var(--gold); color: var(--bar); }
+.btn.alt { background: transparent; color: var(--gold-deep); border-color: var(--gold-deep); }
+
+/* ---------- Cards, tags, news ---------- */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 1.1rem; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 1.2rem 1.3rem; }
+.card p { margin: .4rem 0 0; }
+.meta { color: var(--muted); font-size: .93rem; margin: 0; }
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: .5rem 0; }
+.tag { background: light-dark(#efe7d6, #2b2720); color: light-dark(#5b4a26, #e3d3ad); border-radius: 999px; padding: .12rem .7rem; font-size: .86rem; }
+.skill-row { display: grid; grid-template-columns: 12em minmax(0, 1fr); gap: .8rem; padding: .55rem 0; border-bottom: 1px solid var(--line); align-items: center; }
+@media (max-width: 600px) { .skill-row { grid-template-columns: 1fr; gap: .2rem; } }
+
+.news { list-style: none; padding: 0; margin: 0; }
+.news li { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 1rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.news .date { color: var(--gold-deep); font-weight: 600; }
+@media (max-width: 600px) { .news li { grid-template-columns: 1fr; gap: 0; } }
+
+/* ---------- Timeline entries (research, CV, teaching) ---------- */
+.entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .2rem 1.5rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.entry .when { color: var(--muted); white-space: nowrap; font-size: .95rem; }
+.entry ul { grid-column: 1 / -1; margin: .4rem 0 0; padding-left: 1.2rem; }
+.entry li { margin: .25rem 0; }
+@media (max-width: 600px) { .entry { grid-template-columns: 1fr; } }
+
+.placeholder { color: var(--muted); font-style: italic; }
+
+/* ---------- Footer ---------- */
+footer { background: var(--bar); color: #bdb6a6; font-size: .92rem; }
+footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding: 1.4rem 0; }
+footer a { color: var(--gold); }
